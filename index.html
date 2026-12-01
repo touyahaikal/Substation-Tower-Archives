@@ -1653,7 +1653,7 @@ function SectionForm({ work, section, onSave, onCancel }) {
     /* @__PURE__ */ React.createElement(FormActions, { onCancel, label: section ? "Rename" : "Add section" })
   );
 }
-function LoginModal({ onClose, onConnect, onDemo, initial }) {
+function LoginModal({ onClose, onConnect, initial }) {
   const [f, setF] = useState({ token: "", owner: initial.owner || "", repo: initial.repo || "", branch: initial.branch || "main", path: initial.path || DATA_FILE, imgDir: initial.imgDir || IMG_DIR }), [busy, setBusy] = useState(false), [err, setErr] = useState(""), set = (k, v) => setF((o) => ({ ...o, [k]: v }));
   return /* @__PURE__ */ React.createElement(Modal, { title: "Admin Creator Mode", onClose }, /* @__PURE__ */ React.createElement(
     "form",
@@ -1684,7 +1684,7 @@ function LoginModal({ onClose, onConnect, onDemo, initial }) {
     )),
     /* @__PURE__ */ React.createElement("div", { className: "grid grid-cols-2 gap-3" }, /* @__PURE__ */ React.createElement(Field, { label: "Repo owner" }, /* @__PURE__ */ React.createElement("input", { id: "lg-owner", required: true, className: inputCls, value: f.owner, onChange: (e) => set("owner", e.target.value) })), /* @__PURE__ */ React.createElement(Field, { label: "Repo name" }, /* @__PURE__ */ React.createElement("input", { id: "lg-repo", required: true, className: inputCls, value: f.repo, onChange: (e) => set("repo", e.target.value) })), /* @__PURE__ */ React.createElement(Field, { label: "Branch" }, /* @__PURE__ */ React.createElement("input", { id: "lg-branch", className: inputCls, value: f.branch, onChange: (e) => set("branch", e.target.value) })), /* @__PURE__ */ React.createElement(Field, { label: "Data file path" }, /* @__PURE__ */ React.createElement("input", { id: "lg-path", className: cx(inputCls, "mono"), value: f.path, onChange: (e) => set("path", e.target.value) })), /* @__PURE__ */ React.createElement(Field, { label: "Image folder", hint: "Uploads go here", className: "col-span-2" }, /* @__PURE__ */ React.createElement("input", { id: "lg-imgdir", className: cx(inputCls, "mono"), value: f.imgDir, onChange: (e) => set("imgDir", e.target.value) }))),
     err && /* @__PURE__ */ React.createElement("div", { className: "rounded-md border border-copper/60 bg-copper/10 text-sm px-3 py-2 text-copper", role: "alert" }, err),
-    /* @__PURE__ */ React.createElement("div", { className: "flex flex-wrap gap-2 justify-between pt-3 border-t border-edge mt-2" }, /* @__PURE__ */ React.createElement("button", { type: "button", className: btnGhost, onClick: onDemo }, /* @__PURE__ */ React.createElement(Icon, { name: "FlaskConical", size: 15 }), "Demo admin (no sync)"), /* @__PURE__ */ React.createElement("button", { type: "submit", disabled: busy, className: cx(btnPrimary, busy && "opacity-60") }, /* @__PURE__ */ React.createElement(Icon, { name: busy ? "Loader" : "GitBranch", size: 15 }), busy ? "Connecting\u2026" : "Connect & pull"))
+    /* @__PURE__ */ React.createElement("div", { className: "flex flex-wrap gap-2 justify-end pt-3 border-t border-edge mt-2" }, /* @__PURE__ */ React.createElement("button", { type: "submit", disabled: busy, className: cx(btnPrimary, busy && "opacity-60") }, /* @__PURE__ */ React.createElement(Icon, { name: busy ? "Loader" : "GitBranch", size: 15 }), busy ? "Connecting\u2026" : "Connect & pull"))
   ));
 }
 function AdminRow({ admin, children, className = "" }) {
@@ -3645,10 +3645,7 @@ function App() {
     {
       initial: hint,
       onClose: close,
-      onConnect: connect,
-      onDemo: () => {
-        setAdmin({ mode: "demo" }), setEditor(true), setModal(null), say("Demo admin on. Edits stay in this tab until you export them.");
-      }
+      onConnect: connect
     }
   ), modal && modal.type === "work" && /* @__PURE__ */ React.createElement(Modal, { wide: true, title: modal.work ? `Edit ${modal.work.cn}` : "Add new work", onClose: close }, /* @__PURE__ */ React.createElement(WorkForm, { work: modal.work, works: data.works, onSave: saveWork, onCancel: close })), modal && modal.type === "item" && (() => {
     const w = data.works.find((x) => x.id === modal.workId);
