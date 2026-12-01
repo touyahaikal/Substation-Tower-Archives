@@ -1,0 +1,539 @@
+{
+  "version": 1,
+  "profile": {
+    "name": "Substation Tower",
+    "role": "Musician · Poet · Author",
+    "tagline": "Music, poetry and fiction written under a twilight sky.",
+    "bio": "Substation Tower is a one-person creative archive: synth-pop and ambient records, short poems, and serialized fiction, all made at night beside the grid.",
+    "statement": "I make things the way a substation works: quietly, continuously, and for people who are asleep. The work tries to carry a charge across distance without losing the warmth.",
+    "philosophy": "Keep the line open. Finish small things. Number everything, and let the archive tell the story.",
+    "links": [
+      {
+        "label": "Streaming",
+        "url": "https://example.com/streaming"
+      },
+      {
+        "label": "Bookshop",
+        "url": "https://example.com/books"
+      },
+      {
+        "label": "Bandcamp",
+        "url": "https://example.com/bandcamp"
+      }
+    ],
+    "email": "hello@substationtower.net",
+    "booking": "booking@substationtower.net"
+  },
+  "works": [
+    {
+      "id": "wsr3popi",
+      "cn": "ST-001",
+      "cat": "Discography",
+      "format": "Album",
+      "genre": "Pop",
+      "year": 2024,
+      "title": "An Ode to An Odd Ode",
+      "tagline": "One shall be, Two will",
+      "description": "Once, for a moment;\nTwice, good for you;\nThrice, you that a goodbye shh...",
+      "releaseDate": "2024-06-12",
+      "cover": "",
+      "gallery": [],
+      "credits": [
+        {
+          "role": "Lyrics",
+          "name": "Touya Haikal"
+        },
+        {
+          "role": "Producer",
+          "name": "Touya Haikal"
+        },
+        {
+          "role": "Executive Producer",
+          "name": "Touya Haikal"
+        },
+        {
+          "role": "Mix",
+          "name": "hanturen"
+        }
+      ],
+      "tags": [],
+      "awards": [
+        {
+          "event": "Song Champion Awards",
+          "items": [
+            "Finalist - 2nd Runner Up"
+          ]
+        }
+      ],
+      "featured": false,
+      "sections": [
+        {
+          "id": "slgy6n3n",
+          "name": "Standard",
+          "items": []
+        },
+        {
+          "id": "sor0vtyw",
+          "name": "Deluxe",
+          "items": []
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "events": [],
+  "settings": {
+    "popup": {
+      "enabled": true,
+      "eventId": "auto",
+      "kicker": "SUBSTATION TOWER",
+      "headline": "",
+      "description": "",
+      "date": "",
+      "time": "20:00",
+      "tz": "+08:00",
+      "ctaLabel": "",
+      "ctaUrl": "",
+      "workCn": ""
+    },
+    "home": {
+      "bgUrl": "assets/images/1796139890336-download-76.jpg",
+      "bgOverlay": 0,
+      "bgBlur": 8,
+      "bgPylons": false,
+      "bgBokeh": false,
+      "sections": [
+        {
+          "id": "si33o0be",
+          "name": "Atmospheric Hero Banner",
+          "full": true,
+          "padT": 64,
+          "padB": 72,
+          "bg": {
+            "mode": "featured",
+            "color": "#261d59",
+            "image": "",
+            "overlay": 60,
+            "blur": 0
+          },
+          "blocks": [
+            {
+              "id": "bi7jfqxm",
+              "type": "heroTitle",
+              "x": 0,
+              "y": 0,
+              "w": 7,
+              "h": 8,
+              "z": 2,
+              "align": "left",
+              "sticky": false,
+              "p": {}
+            },
+            {
+              "id": "be4l9iot",
+              "type": "cover",
+              "x": 8,
+              "y": 0,
+              "w": 4,
+              "h": 8,
+              "z": 1,
+              "align": "left",
+              "sticky": false,
+              "p": {}
+            }
+          ]
+        },
+        {
+          "id": "shfzcpkg",
+          "name": "Notice Strip",
+          "full": false,
+          "padT": 48,
+          "padB": 0,
+          "bg": {
+            "mode": "none",
+            "color": "#261d59",
+            "image": "",
+            "overlay": 55,
+            "blur": 0
+          },
+          "blocks": [
+            {
+              "id": "bm338xp2",
+              "type": "notice",
+              "x": 0,
+              "y": 0,
+              "w": 12,
+              "h": 1,
+              "z": 1,
+              "align": "left",
+              "sticky": false,
+              "p": {
+                "rows": 3,
+                "label": "NOTICE"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sddph9p1",
+          "name": "Latest Works",
+          "full": false,
+          "padT": 64,
+          "padB": 32,
+          "bg": {
+            "mode": "none",
+            "color": "#261d59",
+            "image": "",
+            "overlay": 55,
+            "blur": 0
+          },
+          "blocks": [
+            {
+              "id": "b7ijluzf",
+              "type": "works",
+              "x": 0,
+              "y": 0,
+              "w": 9,
+              "h": 1,
+              "z": 1,
+              "align": "left",
+              "sticky": false,
+              "p": {
+                "count": 9,
+                "cols": 3,
+                "title": "Latest Works",
+                "more": "Releases more +"
+              }
+            },
+            {
+              "id": "bey4ftp6",
+              "type": "side",
+              "x": 9,
+              "y": 0,
+              "w": 3,
+              "h": 1,
+              "z": 1,
+              "align": "left",
+              "sticky": true,
+              "p": {
+                "count": 3,
+                "title": "LATEST TRANSMISSIONS"
+              }
+            }
+          ]
+        },
+        {
+          "id": "svn9abvt",
+          "name": "Schedule",
+          "full": false,
+          "padT": 32,
+          "padB": 64,
+          "bg": {
+            "mode": "none",
+            "color": "#261d59",
+            "image": "",
+            "overlay": 55,
+            "blur": 0
+          },
+          "blocks": [
+            {
+              "id": "b18adbdv",
+              "type": "schedule",
+              "x": 0,
+              "y": 0,
+              "w": 12,
+              "h": 1,
+              "z": 1,
+              "align": "left",
+              "sticky": false,
+              "p": {
+                "count": 3,
+                "title": "Schedule"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "pages": {
+      "library": {
+        "sections": [
+          {
+            "id": "sec-library",
+            "name": "Page content",
+            "full": false,
+            "padT": 32,
+            "padB": 48,
+            "bg": {
+              "mode": "none",
+              "color": "#261d59",
+              "image": "",
+              "overlay": 55,
+              "blur": 0
+            },
+            "blocks": [
+              {
+                "id": "blk-library",
+                "type": "page",
+                "x": 0,
+                "y": 0,
+                "w": 12,
+                "h": 1,
+                "z": 1,
+                "align": "left",
+                "sticky": false,
+                "p": {
+                  "page": "library"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "news": {
+        "sections": [
+          {
+            "id": "sec-news",
+            "name": "Page content",
+            "full": false,
+            "padT": 32,
+            "padB": 48,
+            "bg": {
+              "mode": "none",
+              "color": "#261d59",
+              "image": "",
+              "overlay": 55,
+              "blur": 0
+            },
+            "blocks": [
+              {
+                "id": "blk-news",
+                "type": "page",
+                "x": 0,
+                "y": 0,
+                "w": 12,
+                "h": 1,
+                "z": 1,
+                "align": "left",
+                "sticky": false,
+                "p": {
+                  "page": "news"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "events": {
+        "sections": [
+          {
+            "id": "sec-events",
+            "name": "Page content",
+            "full": false,
+            "padT": 32,
+            "padB": 48,
+            "bg": {
+              "mode": "none",
+              "color": "#261d59",
+              "image": "",
+              "overlay": 55,
+              "blur": 0
+            },
+            "blocks": [
+              {
+                "id": "blk-events",
+                "type": "page",
+                "x": 0,
+                "y": 0,
+                "w": 12,
+                "h": 1,
+                "z": 1,
+                "align": "left",
+                "sticky": false,
+                "p": {
+                  "page": "events"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "profile": {
+        "sections": [
+          {
+            "id": "sec-profile",
+            "name": "Page content",
+            "full": false,
+            "padT": 32,
+            "padB": 48,
+            "bg": {
+              "mode": "none",
+              "color": "#261d59",
+              "image": "",
+              "overlay": 55,
+              "blur": 0
+            },
+            "blocks": [
+              {
+                "id": "blk-profile",
+                "type": "page",
+                "x": 0,
+                "y": 0,
+                "w": 12,
+                "h": 1,
+                "z": 1,
+                "align": "left",
+                "sticky": false,
+                "p": {
+                  "page": "profile"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "styles": {
+      "pack": "custom",
+      "head": "Oswald",
+      "body": "Barlow Condensed",
+      "meta": "Playfair Display",
+      "base": 14,
+      "hscale": 80,
+      "ls": 0,
+      "theme": "dark",
+      "preset": "obsidian",
+      "colors": {
+        "bg": "#0a0a0c",
+        "surface": "#17171c",
+        "highlight": "#e9dcc0",
+        "text": "#f3f3f5",
+        "border": "#2c2c34"
+      },
+      "accent": "#0d00ff",
+      "corners": "rounded",
+      "radius": null,
+      "gap": 32
+    },
+    "nav": [
+      {
+        "id": "home",
+        "show": true
+      },
+      {
+        "id": "library",
+        "show": true
+      },
+      {
+        "id": "news",
+        "show": true
+      },
+      {
+        "id": "events",
+        "show": true
+      },
+      {
+        "id": "profile",
+        "show": true
+      }
+    ],
+    "custom": [],
+    "free": {
+      "home": {
+        "on": false,
+        "w": 1440,
+        "h": 900,
+        "bg": {
+          "mode": "none",
+          "color": "#060027",
+          "color2": "#261d59",
+          "angle": 160,
+          "image": "",
+          "overlay": 0
+        },
+        "grid": {
+          "show": false,
+          "snap": true,
+          "size": 20
+        },
+        "els": []
+      },
+      "library": {
+        "on": false,
+        "w": 1440,
+        "h": 900,
+        "bg": {
+          "mode": "none",
+          "color": "#060027",
+          "color2": "#261d59",
+          "angle": 160,
+          "image": "",
+          "overlay": 0
+        },
+        "grid": {
+          "show": false,
+          "snap": true,
+          "size": 20
+        },
+        "els": []
+      },
+      "news": {
+        "on": false,
+        "w": 1440,
+        "h": 900,
+        "bg": {
+          "mode": "none",
+          "color": "#060027",
+          "color2": "#261d59",
+          "angle": 160,
+          "image": "",
+          "overlay": 0
+        },
+        "grid": {
+          "show": false,
+          "snap": true,
+          "size": 20
+        },
+        "els": []
+      },
+      "events": {
+        "on": false,
+        "w": 1440,
+        "h": 900,
+        "bg": {
+          "mode": "none",
+          "color": "#060027",
+          "color2": "#261d59",
+          "angle": 160,
+          "image": "",
+          "overlay": 0
+        },
+        "grid": {
+          "show": false,
+          "snap": true,
+          "size": 20
+        },
+        "els": []
+      },
+      "profile": {
+        "on": false,
+        "w": 1440,
+        "h": 900,
+        "bg": {
+          "mode": "none",
+          "color": "#060027",
+          "color2": "#261d59",
+          "angle": 160,
+          "image": "",
+          "overlay": 0
+        },
+        "grid": {
+          "show": false,
+          "snap": true,
+          "size": 20
+        },
+        "els": []
+      }
+    }
+  }
+}
