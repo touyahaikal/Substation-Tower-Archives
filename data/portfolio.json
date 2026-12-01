@@ -70,7 +70,26 @@
         {
           "id": "slgy6n3n",
           "name": "Standard",
-          "items": []
+          "items": [
+            {
+              "id": "i132f3da",
+              "number": 1,
+              "title": "Bubble",
+              "type": "Album Track",
+              "duration": "",
+              "body": "",
+              "tagline": "",
+              "description": "",
+              "cover": "",
+              "gallery": [],
+              "releaseDate": "2024-06-12",
+              "credits": [],
+              "tags": [],
+              "annotations": "",
+              "notes": "",
+              "words": ""
+            }
+          ]
         },
         {
           "id": "sor0vtyw",
@@ -78,10 +97,298 @@
           "items": []
         }
       ]
+    },
+    {
+      "id": "weglh9s2",
+      "cn": "ST-002",
+      "cat": "Anthology",
+      "format": "Poetry",
+      "genre": "",
+      "year": 2026,
+      "title": "Poet The Plot",
+      "tagline": "",
+      "description": "We were forced to do so...",
+      "releaseDate": "2026-06-16",
+      "cover": "",
+      "gallery": [],
+      "credits": [
+        {
+          "role": "Poet",
+          "name": "Touya Haikal"
+        }
+      ],
+      "tags": [
+        "Admiration"
+      ],
+      "awards": [],
+      "featured": false,
+      "sections": [
+        {
+          "id": "s8am88lo",
+          "name": "Chapter 1",
+          "items": [
+            {
+              "id": "ivi8tlb7",
+              "number": 1,
+              "title": "Ode to the Odd",
+              "type": "Lead Poem",
+              "duration": "",
+              "body": "",
+              "tagline": "",
+              "description": "",
+              "cover": "",
+              "gallery": [],
+              "releaseDate": "",
+              "credits": [],
+              "tags": [],
+              "annotations": "",
+              "notes": "",
+              "words": ""
+            },
+            {
+              "id": "i6r6gnl7",
+              "number": 2,
+              "title": "Zephyr",
+              "type": "Series Piece",
+              "duration": "",
+              "body": "",
+              "tagline": "",
+              "description": "",
+              "cover": "",
+              "gallery": [],
+              "releaseDate": "",
+              "credits": [],
+              "tags": [],
+              "annotations": "",
+              "notes": "",
+              "words": ""
+            },
+            {
+              "id": "irnr1t5d",
+              "number": 3,
+              "title": "Beautiful Narrative",
+              "type": "Series Piece",
+              "duration": "",
+              "body": "",
+              "tagline": "",
+              "description": "",
+              "cover": "",
+              "gallery": [],
+              "releaseDate": "",
+              "credits": [],
+              "tags": [],
+              "annotations": "",
+              "notes": "",
+              "words": ""
+            },
+            {
+              "id": "im5pf3x4",
+              "number": 4,
+              "title": "Write My Eyes, Write My Book",
+              "type": "Series Piece",
+              "duration": "",
+              "body": "",
+              "tagline": "",
+              "description": "",
+              "cover": "",
+              "gallery": [],
+              "releaseDate": "",
+              "credits": [],
+              "tags": [],
+              "annotations": "",
+              "notes": "",
+              "words": ""
+            },
+            {
+              "id": "iadariky",
+              "number": 5,
+              "title": "Align A Line In Shrine",
+              "type": "Series Piece",
+              "duration": "",
+              "body": "",
+              "tagline": "",
+              "description": "",
+              "cover": "",
+              "gallery": [],
+              "releaseDate": "",
+              "credits": [],
+              "tags": [],
+              "annotations": "",
+              "notes": "",
+              "words": ""
+            },
+            {
+              "id": "ibr5x0oq",
+              "number": 6,
+              "title": "One Hundred Flowers",
+              "type": "Series Piece",
+              "duration": "",
+              "body": "",
+              "tagline": "",
+              "description": "",
+              "cover": "",
+              "gallery": [],
+              "releaseDate": "",
+              "credits": [],
+              "tags": [],
+              "annotations": "",
+              "notes": "",
+              "words": ""
+            },
+            {
+              "id": "iauzol1v",
+              "number": 7,
+              "title": "Love Crashout",
+              "type": "Series Piece",
+              "duration": "",
+              "body": "",
+              "tagline": "",
+              "description": "",
+              "cover": "",
+              "gallery": [],
+              "releaseDate": "",
+              "credits": [],
+              "tags": [],
+              "annotations": "",
+              "notes": "",
+              "words": ""
+            },
+            {
+              "id": "ibbivqcc",
+              "number": 8,
+              "title": "Aesthetic Artistry",
+              "type": "Series Piece",
+              "duration": "",
+              "body": "",
+              "tagline": "",
+              "description": "",
+              "cover": "",
+              "gallery": [],
+              "releaseDate": "",
+              "credits": [],
+              "tags": [],
+              "annotations": "",
+              "notes": "",
+              "words": ""
+            },
+            {
+              "id": "ibookivs",
+              "number": 9,
+              "title": "Librarian",
+              "type": "Series Piece",
+              "duration": "",
+              "body": "",
+              "tagline": "",
+              "description": "",
+              "cover": "",
+              "gallery": [],
+              "releaseDate": "",
+              "credits": [],
+              "tags": [],
+              "annotations": "",
+              "notes": "",
+              "words": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w7h2hr36",
+      "cn": "ST-003",
+      "cat": "Bibliography",
+      "format": "Novel",
+      "genre": "Action",
+      "year": 2026,
+      "title": "Saki Baki",
+      "tagline": "Apakah yang mereka jumpa di sini? Sisa yang tertinggal berkurun lama. Berabad terpelihara, kini...",
+      "description": "",
+      "releaseDate": "",
+      "cover": "",
+      "gallery": [],
+      "credits": [
+        {
+          "role": "Writer",
+          "name": ""
+        }
+      ],
+      "tags": [],
+      "awards": [],
+      "featured": false,
+      "sections": [
+        {
+          "id": "sf1eeho8",
+          "name": "Main Chapters",
+          "items": [
+            {
+              "id": "imvpgn7j",
+              "number": 1,
+              "title": "Episod 1: Saki Baki",
+              "type": "Chapter",
+              "duration": "",
+              "body": "",
+              "tagline": "",
+              "description": "",
+              "cover": "",
+              "gallery": [],
+              "releaseDate": "",
+              "credits": [],
+              "tags": [],
+              "annotations": "",
+              "notes": "",
+              "words": ""
+            },
+            {
+              "id": "ixev1ovu",
+              "number": 2,
+              "title": "Episod 2: Sebuah Sejarah",
+              "type": "Chapter",
+              "duration": "",
+              "body": "",
+              "tagline": "",
+              "description": "",
+              "cover": "",
+              "gallery": [],
+              "releaseDate": "",
+              "credits": [],
+              "tags": [],
+              "annotations": "",
+              "notes": "",
+              "words": ""
+            }
+          ]
+        }
+      ]
     }
   ],
-  "news": [],
-  "events": [],
+  "news": [
+    {
+      "id": "n6pipmuo",
+      "title": "Touya Haikal's 1st Debut Album <An Ode to An Odd Ode> Announcement",
+      "date": "2024-05-29",
+      "category": "Announcement",
+      "pinned": false,
+      "image": "",
+      "summary": "Stepping into the spotlights",
+      "body": "Touya Haikal\n1st Debut Album <An Ode to An Odd Ode>\nReleased Online\n\nSpotify : [Link]\n\n#Touya_Haikal\n#An Ode to An Odd Ode\n#To_You"
+    }
+  ],
+  "events": [
+    {
+      "id": "etxujvdn",
+      "title": "An Ode to An Odd Ode",
+      "category": "Music Release",
+      "workType": "Discography",
+      "workCn": "ST-001",
+      "date": "2024-06-12",
+      "time": "23:00",
+      "tz": "+08:00",
+      "venue": "Glasshouse",
+      "url": "",
+      "notes": "",
+      "status": ""
+    }
+  ],
   "settings": {
     "popup": {
       "enabled": true,
