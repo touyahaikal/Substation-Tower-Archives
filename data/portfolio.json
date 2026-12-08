@@ -412,8 +412,8 @@
       "bgUrl": "assets/images/1796139890336-download-76.jpg",
       "bgOverlay": 0,
       "bgBlur": 8,
-      "bgPylons": false,
-      "bgBokeh": false,
+      "bgPylons": true,
+      "bgBokeh": true,
       "sections": [
         {
           "id": "si33o0be",
@@ -711,18 +711,18 @@
       "body": "Barlow Condensed",
       "meta": "Playfair Display",
       "base": 16,
-      "hscale": 80,
+      "hscale": 120,
       "ls": 0,
       "theme": "dark",
-      "preset": "obsidian",
+      "preset": "midnight",
       "colors": {
-        "bg": "#0a0a0c",
-        "surface": "#17171c",
-        "highlight": "#e9dcc0",
-        "text": "#f3f3f5",
-        "border": "#2c2c34"
+        "bg": "#060027",
+        "surface": "#261d59",
+        "highlight": "#f4e8c1",
+        "text": "#f8fafc",
+        "border": "#392d7a"
       },
-      "accent": "#0d00ff",
+      "accent": "#6c63ff",
       "corners": "rounded",
       "radius": null,
       "gap": 32
