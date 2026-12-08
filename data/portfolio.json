@@ -36,8 +36,11 @@
       "tagline": "One shall be, Two will",
       "description": "Once, for a moment;\nTwice, good for you;\nThrice, you that a goodbye shh...",
       "releaseDate": "2024-06-12",
-      "cover": "",
-      "gallery": [],
+      "cover": "assets/images/1796743176324-inshot-20240521-120758899.jpg",
+      "gallery": [
+        "assets/images/1796743176324-inshot-20240521-120758899.jpg",
+        "assets/images/1796743207591-inshot-20240522-211650655.jpg"
+      ],
       "credits": [
         {
           "role": "Lyrics",
@@ -80,14 +83,16 @@
               "body": "",
               "tagline": "",
               "description": "",
-              "cover": "",
+              "cover": "assets/images/1796743176324-inshot-20240521-120758899.jpg",
               "gallery": [],
               "releaseDate": "2024-06-12",
               "credits": [],
               "tags": [],
               "annotations": "",
               "notes": "",
-              "words": ""
+              "words": "",
+              "sectionId": "slgy6n3n",
+              "sectionName": "Standard"
             }
           ]
         },
@@ -705,7 +710,7 @@
       "head": "Oswald",
       "body": "Barlow Condensed",
       "meta": "Playfair Display",
-      "base": 14,
+      "base": 16,
       "hscale": 80,
       "ls": 0,
       "theme": "dark",
@@ -766,7 +771,7 @@
         "els": []
       },
       "library": {
-        "on": false,
+        "on": true,
         "w": 1440,
         "h": 900,
         "bg": {
